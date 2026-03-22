@@ -1,0 +1,140 @@
+Date: 10/3/2026
+Time: 5:17
+Phone Number: +6281234567890
+Message: Reminder test #1
+--------------------
+Date: 10/3/2026
+Time: 5:17
+Phone Number: +6281234567890
+Message: Reminder test #2
+--------------------
+Date: 10/3/2026
+Time: 5:18
+Phone Number: +6281234567890
+Message: Reminder test #3
+--------------------
+Date: 10/3/2026
+Time: 5:23
+Phone Number: +6283133032810
+Message: Reminder test #1
+--------------------
+Date: 10/3/2026
+Time: 5:24
+Phone Number: +6283133032810
+Message: Reminder test #2
+--------------------
+Date: 10/3/2026
+Time: 5:24
+Phone Number: +6283133032810
+Message: Reminder test #3
+--------------------
+Date: 10/3/2026
+Time: 5:24
+Phone Number: +6283133032810
+Message: Reminder test #4
+--------------------
+Date: 10/3/2026
+Time: 5:25
+Phone Number: +6283133032810
+Message: Reminder test #5
+--------------------
+Date: 10/3/2026
+Time: 5:25
+Phone Number: +6283133032810
+Message: Reminder test #6
+--------------------
+Date: 10/3/2026
+Time: 5:26
+Phone Number: +6283133032810
+Message: Reminder test #7
+--------------------
+Date: 10/3/2026
+Time: 5:26
+Phone Number: +6283133032810
+Message: Reminder test #8
+--------------------
+Date: 10/3/2026
+Time: 5:27
+Phone Number: +6283133032810
+Message: Reminder test #9
+--------------------
+Date: 10/3/2026
+Time: 5:27
+Phone Number: +6283133032810
+Message: Reminder test #10
+--------------------
+Date: 10/3/2026
+Time: 5:28
+Phone Number: +6283133032810
+Message: Reminder test #1
+--------------------
+Date: 10/3/2026
+Time: 5:28
+Phone Number: +6283133032810
+Message: Reminder test #2
+--------------------
+Date: 10/3/2026
+Time: 5:29
+Phone Number: +6283133032810
+Message: Reminder test #3
+--------------------
+Date: 10/3/2026
+Time: 5:29
+Phone Number: +6283133032810
+Message: Reminder test #4
+--------------------
+Date: 10/3/2026
+Time: 5:29
+Phone Number: +6283133032810
+Message: Reminder test #5
+--------------------
+Date: 10/3/2026
+Time: 5:30
+Phone Number: +6283133032810
+Message: Reminder test #6
+--------------------
+Date: 10/3/2026
+Time: 5:30
+Phone Number: +6283133032810
+Message: Reminder test #7
+--------------------
+Date: 10/3/2026
+Time: 5:31
+Phone Number: +6283133032810
+Message: Reminder test #8
+--------------------
+Date: 10/3/2026
+Time: 5:31
+Phone Number: +6283133032810
+Message: Reminder test #9
+--------------------
+Date: 10/3/2026
+Time: 5:31
+Phone Number: +6283133032810
+Message: Reminder test #10
+--------------------
+Date: 10/3/2026
+Time: 5:38
+Phone Number: +6283133032810
+Message: Reminder test #1
+--------------------
+Date: 10/3/2026
+Time: 5:38
+Phone Number: +6283133032810
+Message: Reminder test #2
+--------------------
+Date: 10/3/2026
+Time: 5:39
+Phone Number: +6283133032810
+Message: Reminder test #3
+--------------------
+Date: 10/3/2026
+Time: 5:39
+Phone Number: +6283133032810
+Message: Reminder test #4
+--------------------
+Date: 10/3/2026
+Time: 5:40
+Phone Number: +6283133032810
+Message: Reminder test #5
+--------------------
